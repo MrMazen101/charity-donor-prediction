@@ -5,7 +5,7 @@
 Helps a charity decide who to write to. People who earn more than $50,000 a year are the most likely donors, so the
 model predicts income from census data and ranks people by it.
 
-![Dashboard](docs/dashboard.png)
+![Planning a campaign, then checking one person](docs/demo.gif)
 
 ## Results
 
